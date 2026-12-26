@@ -43,7 +43,7 @@ npm -v
 
 ### Step 2: Download This Project
 ```bash
-git clone https://github.com/YOUR_USERNAME/pandit-mayur-bhatt-website.git
+git clone https://github.com/ADITYASINGHTHAKUR09/pandit-mayur-bhatt-website.git
 cd pandit-mayur-bhatt-website
 ```
 
