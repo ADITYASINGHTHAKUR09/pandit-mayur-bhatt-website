@@ -2,10 +2,6 @@ import React, { useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
   CheckCircle2,
-  CreditCard,
-  Landmark,
-  HeartHandshake,
-  ShieldCheck,
   MessageCircle,
   Calendar,
   Clock,
@@ -47,7 +43,7 @@ export const BookingPage: React.FC = () => {
   const [ceremonyLanguage, setCeremonyLanguage] = useState<Language>(language);
   const [guestsCount, setGuestsCount] = useState('25');
   const [notes, setNotes] = useState('');
-  const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('card_deposit');
+  const [paymentMethod] = useState<PaymentMethod>('dakshina_on_day');
   const [errors, setErrors] = useState<FormErrors>({});
   const [confirmed, setConfirmed] = useState<BookingRecord | null>(null);
 
@@ -164,16 +160,10 @@ export const BookingPage: React.FC = () => {
                 <span className="text-ink-muted">{t.booking.confirmation.time}</span>
                 <span className="font-medium text-ink">{confirmed.preferredTime}</span>
               </div>
-              <div className="flex justify-between gap-4 border-b border-ivory-border/70 pb-2">
+              <div className="flex justify-between gap-4">
                 <span className="text-ink-muted">{t.booking.confirmation.language}</span>
                 <span className="font-medium text-ink">
                   {LANGUAGE_META[confirmed.languagePreference].nativeLabel}
-                </span>
-              </div>
-              <div className="flex justify-between gap-4">
-                <span className="text-ink-muted">{t.booking.confirmation.paymentMethod}</span>
-                <span className="font-medium text-ink text-right">
-                  {paymentLabel(confirmed.paymentMethod)}
                 </span>
               </div>
             </div>
@@ -418,65 +408,6 @@ export const BookingPage: React.FC = () => {
               />
             </div>
 
-            {/* Payment Preference */}
-            <div className="pt-4 border-t border-ivory-border">
-              <h2 className="font-serif text-2xl font-semibold text-maroon mb-1">
-                {t.booking.paymentTitle}
-              </h2>
-              <p className="text-sm text-ink-muted mb-4">{t.booking.paymentSubtitle}</p>
-
-              <div className="space-y-3">
-                {[
-                  {
-                    id: 'card_deposit' as PaymentMethod,
-                    title: t.booking.paymentCard,
-                    desc: t.booking.paymentCardDesc,
-                    icon: CreditCard,
-                  },
-                  {
-                    id: 'bank_transfer' as PaymentMethod,
-                    title: t.booking.paymentBank,
-                    desc: t.booking.paymentBankDesc,
-                    icon: Landmark,
-                  },
-                  {
-                    id: 'dakshina_on_day' as PaymentMethod,
-                    title: t.booking.paymentCash,
-                    desc: t.booking.paymentCashDesc,
-                    icon: HeartHandshake,
-                  },
-                ].map((opt) => {
-                  const Icon = opt.icon;
-                  const active = paymentMethod === opt.id;
-                  return (
-                    <label
-                      key={opt.id}
-                      className={`flex items-start gap-3.5 p-4 rounded-2xl border cursor-pointer transition-colors ${
-                        active
-                          ? 'bg-saffron-soft border-saffron'
-                          : 'bg-ivory border-ivory-border hover:border-gold'
-                      }`}
-                    >
-                      <input
-                        type="radio"
-                        name="paymentMethod"
-                        checked={active}
-                        onChange={() => setPaymentMethod(opt.id)}
-                        className="mt-1 accent-maroon"
-                      />
-                      <Icon className={`w-5 h-5 shrink-0 mt-0.5 ${active ? 'text-maroon' : 'text-gold'}`} />
-                      <div>
-                        <div className="text-sm font-semibold text-maroon">{opt.title}</div>
-                        <div className="text-xs text-ink-light mt-0.5 leading-relaxed">
-                          {opt.desc}
-                        </div>
-                      </div>
-                    </label>
-                  );
-                })}
-              </div>
-            </div>
-
             <button
               type="submit"
               className="w-full rounded-full bg-saffron hover:bg-saffron-dark text-white font-semibold text-base py-4 shadow-sm transition-colors"
@@ -532,12 +463,11 @@ export const BookingPage: React.FC = () => {
                 </div>
 
                 <div className="pt-4 border-t border-ivory-border text-xs text-ink-light leading-relaxed">
-                  Dakshina and any travel arrangements are discussed respectfully with Pandit Mayur Bhatt upon confirmation.
-                </div>
-
-                <div className="flex items-start gap-2 bg-ivory rounded-xl p-3 text-xs text-ink-muted">
-                  <ShieldCheck className="w-4 h-4 text-sage shrink-0 mt-0.5" />
-                  <span>{t.booking.secureNote}</span>
+                  {language === 'hi'
+                    ? 'कोई ऑनलाइन भुगतान आवश्यक नहीं है। पंडित मयूर भट्ट पुष्टि के समय सीधे फ़ोन या व्हाट्सएप पर शुभ मुहूर्त और सभी विवरण साझा करेंगे।'
+                    : language === 'gu'
+                    ? 'કોઈ ઓનલાઈન ચુકવણીની જરૂર નથી. પંડિત મયુર ભટ્ટ પુષ્ટિ સમયે સીધા ફોન અથવા વોટ્સએપ પર શુભ મુહૂર્ત અને વિગતો જણાવશે.'
+                    : 'No online payment required. Pandit Mayur Bhatt will confirm your muhurat and discuss ceremony details directly via phone or WhatsApp.'}
                 </div>
               </div>
             </div>
