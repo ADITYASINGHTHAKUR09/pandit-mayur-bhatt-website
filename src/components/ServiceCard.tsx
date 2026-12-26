@@ -26,13 +26,10 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service }) => {
       </div>
 
       <div className="p-6 flex flex-col flex-1">
-        <div className="flex items-center justify-between gap-2 text-xs text-ink-muted mb-2.5">
+        <div className="flex items-center gap-2 text-xs text-ink-muted mb-2.5">
           <span className="inline-flex items-center gap-1">
             <Clock className="w-3.5 h-3.5 text-gold" />
             {service.durationHours}
-          </span>
-          <span className="font-medium text-maroon">
-            £{service.suggestedDakshina}
           </span>
         </div>
 

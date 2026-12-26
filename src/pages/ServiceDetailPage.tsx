@@ -56,7 +56,7 @@ export const ServiceDetailPage: React.FC = () => {
                 {service.fullDescription[language]}
               </p>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                 <div className="bg-ivory rounded-xl border border-ivory-border p-3.5">
                   <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-ink-muted">
                     <Clock className="w-3.5 h-3.5 text-gold" />
@@ -67,14 +67,6 @@ export const ServiceDetailPage: React.FC = () => {
                   </div>
                 </div>
                 <div className="bg-ivory rounded-xl border border-ivory-border p-3.5">
-                  <div className="text-[11px] uppercase tracking-wider text-ink-muted">
-                    {t.serviceDetail.dakshinaLabel}
-                  </div>
-                  <div className="text-lg font-serif font-semibold text-maroon mt-0.5">
-                    £{service.suggestedDakshina}
-                  </div>
-                </div>
-                <div className="bg-ivory rounded-xl border border-ivory-border p-3.5 col-span-2 sm:col-span-1">
                   <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-ink-muted">
                     <Globe className="w-3.5 h-3.5 text-gold" />
                     <span>{t.serviceDetail.languagesLabel}</span>
@@ -141,13 +133,9 @@ export const ServiceDetailPage: React.FC = () => {
                 {t.serviceDetail.samagriGuidance}
               </h2>
             </div>
-            <p className="text-sm sm:text-base leading-relaxed text-ink-light mb-5">
+            <p className="text-sm sm:text-base leading-relaxed text-ink-light">
               {service.samagriNote[language]}
             </p>
-            <div className="pt-4 border-t border-gold/40 flex items-center justify-between text-sm">
-              <span className="text-ink-muted">{t.serviceDetail.depositLabel}</span>
-              <span className="font-semibold text-maroon">£{service.depositAmount}</span>
-            </div>
           </div>
         </div>
       </section>

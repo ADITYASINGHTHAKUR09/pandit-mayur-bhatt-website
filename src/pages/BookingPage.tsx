@@ -260,7 +260,7 @@ export const BookingPage: React.FC = () => {
               >
                 {PUJA_SERVICES.map((s) => (
                   <option key={s.id} value={s.id}>
-                    {s.name[language]} — £{s.suggestedDakshina}
+                    {s.name[language]}
                   </option>
                 ))}
               </select>
@@ -522,21 +522,8 @@ export const BookingPage: React.FC = () => {
                   )}
                 </div>
 
-                <div className="pt-4 border-t border-ivory-border space-y-2 text-sm">
-                  <div className="flex justify-between">
-                    <span className="text-ink-muted">{t.booking.estimatedTotal}</span>
-                    <span className="font-medium text-ink">
-                      £{selectedService.suggestedDakshina}
-                    </span>
-                  </div>
-                  <div className="flex justify-between text-base font-semibold text-maroon pt-1">
-                    <span>{t.booking.depositDueNow}</span>
-                    <span>
-                      {paymentMethod === 'dakshina_on_day'
-                        ? '£0'
-                        : `£${selectedService.depositAmount}`}
-                    </span>
-                  </div>
+                <div className="pt-4 border-t border-ivory-border text-xs text-ink-light leading-relaxed">
+                  Dakshina and any travel arrangements are discussed respectfully with Pandit Mayur Bhatt upon confirmation.
                 </div>
 
                 <div className="flex items-start gap-2 bg-ivory rounded-xl p-3 text-xs text-ink-muted">
