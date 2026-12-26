@@ -33,7 +33,7 @@ export const AboutPage: React.FC = () => {
               <div className="bg-ivory p-3 rounded-[1.75rem] border border-gold/50 shadow-soft">
                 <div className="aspect-[3/4] rounded-[1.25rem] overflow-hidden bg-ivory-deep">
                   <img
-                    src="/images/pandit-portrait.jpg"
+                    src="./images/pandit-portrait.jpg"
                     alt={t.brand.name}
                     className="w-full h-full object-cover object-center"
                   />

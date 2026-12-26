@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { LanguageProvider } from './i18n/LanguageContext';
 import { BookingProvider } from './context/BookingContext';
 import { Navbar } from './components/Navbar';
@@ -27,7 +27,7 @@ export function App() {
   return (
     <LanguageProvider>
       <BookingProvider>
-        <BrowserRouter>
+        <HashRouter>
           <ScrollToTop />
           <div className="min-h-screen flex flex-col bg-ivory text-ink">
             <Navbar />
@@ -48,7 +48,7 @@ export function App() {
             <WhatsAppFloat />
             <CookieBanner />
           </div>
-        </BrowserRouter>
+        </HashRouter>
       </BookingProvider>
     </LanguageProvider>
   );

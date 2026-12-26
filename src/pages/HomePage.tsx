@@ -88,7 +88,7 @@ export const HomePage: React.FC = () => {
                 <figure className="relative bg-surface p-2.5 sm:p-3 rounded-[1.75rem] border border-ivory-border shadow-soft overflow-hidden">
                   <div className="aspect-[4/3] rounded-[1.25rem] overflow-hidden bg-ivory-deep">
                     <img
-                      src="/images/hero-ceremony.jpg"
+                      src="./images/hero-ceremony.jpg"
                       alt={t.hero.imageCaption}
                       className="w-full h-full object-cover"
                     />
@@ -180,7 +180,7 @@ export const HomePage: React.FC = () => {
               <div className="bg-ivory p-3 rounded-[1.75rem] border border-gold/50 shadow-soft max-w-md mx-auto">
                 <div className="aspect-[3/4] rounded-[1.25rem] overflow-hidden bg-ivory-deep">
                   <img
-                    src="/images/pandit-portrait.jpg"
+                    src="./images/pandit-portrait.jpg"
                     alt={t.brand.name}
                     className="w-full h-full object-cover object-center"
                   />
@@ -432,19 +432,19 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
-                src: '/images/pandit-portrait.jpg',
+                src: './images/pandit-portrait.jpg',
                 caption: 'Floral Ganesha Mandap · Pandit Mayur Bhatt',
               },
               {
-                src: '/images/pandit-mandap-alt.jpg',
+                src: './images/pandit-mandap-alt.jpg',
                 caption: 'Wedding Mandap Setup · Namaste Welcome',
               },
               {
-                src: '/images/hero-ceremony.jpg',
+                src: './images/hero-ceremony.jpg',
                 caption: 'Auspicious Kalash & Puja Preparation',
               },
               {
-                src: '/images/service-wedding.jpg',
+                src: './images/service-wedding.jpg',
                 caption: 'Sacred Vedic Havan & Marigold Garlands',
               },
             ].map((item) => (
