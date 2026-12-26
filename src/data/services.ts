@@ -757,7 +757,7 @@ export const PUJA_SERVICES: PujaService[] = [
     id: 'shraddha-vidhi',
     slug: 'shraddha-vidhi',
     category: 'life_events',
-    image: '',
+    image: './images/service-shraddha.jpg',
     durationHours: '1.5 – 2.5 hrs',
     suggestedDakshina: 0,
     depositAmount: 0,
