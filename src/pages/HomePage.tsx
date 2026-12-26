@@ -436,16 +436,32 @@ export const HomePage: React.FC = () => {
                 caption: 'Floral Ganesha Mandap · Pandit Mayur Bhatt',
               },
               {
+                src: './images/real/rudrabhishek-shiva.jpg',
+                caption: 'Rudrabhishek · Sacred Shiva Lingam Altar',
+              },
+              {
+                src: './images/real/satyanarayan-setup.jpg',
+                caption: 'Satyanarayan Puja & Katha Setup',
+              },
+              {
+                src: './images/real/ganesh-festival-altar.jpg',
+                caption: 'Festival Ganesh & Lakshmi Altar',
+              },
+              {
                 src: './images/pandit-mandap-alt.jpg',
-                caption: 'Wedding Mandap Setup · Namaste Welcome',
+                caption: 'Wedding Mandap Welcome · Namaste',
               },
               {
-                src: './images/hero-ceremony.jpg',
-                caption: 'Auspicious Kalash & Puja Preparation',
+                src: './images/real/mahamrityunjaya-panchdev.jpg',
+                caption: 'Mahamrityunjaya & Panchdevta Pujan',
               },
               {
-                src: './images/service-wedding.jpg',
-                caption: 'Sacred Vedic Havan & Marigold Garlands',
+                src: './images/real/havan-fire.jpg',
+                caption: 'Sacred Vedic Havan & Fire Ritual',
+              },
+              {
+                src: './images/real/engagement-supari.jpg',
+                caption: 'Engagement · Sacred Supari Ritual',
               },
             ].map((item) => (
               <figure
