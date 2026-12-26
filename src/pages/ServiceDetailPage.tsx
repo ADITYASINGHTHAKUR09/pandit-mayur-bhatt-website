@@ -35,11 +35,19 @@ export const ServiceDetailPage: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6">
               <div className="aspect-[4/3] rounded-2xl overflow-hidden border border-gold/40 shadow-soft bg-ivory-deep">
-                <img
-                  src={service.image}
-                  alt={service.name[language]}
-                  className="w-full h-full object-cover"
-                />
+                {service.image ? (
+                  <img
+                    src={service.image}
+                    alt={service.name[language]}
+                    className="w-full h-full object-cover"
+                  />
+                ) : (
+                  <div className="w-full h-full flex flex-col items-center justify-center bg-ivory text-maroon/75 p-8 text-center">
+                    <span className="font-serif text-7xl text-gold mb-3" aria-hidden="true">ॐ</span>
+                    <p className="font-serif text-xl text-maroon">{service.name[language]}</p>
+                    <p className="text-xs text-ink-muted mt-1">{t.brand.name}</p>
+                  </div>
+                )}
               </div>
             </div>
 

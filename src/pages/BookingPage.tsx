@@ -489,11 +489,20 @@ export const BookingPage: React.FC = () => {
           <aside className="lg:col-span-4 lg:sticky lg:top-28 space-y-5">
             <div className="bg-surface rounded-3xl border border-gold/50 shadow-card overflow-hidden">
               <div className="aspect-[16/10] bg-ivory-deep overflow-hidden">
-                <img
-                  src={selectedService.image}
-                  alt={selectedService.name[language]}
-                  className="w-full h-full object-cover"
-                />
+                {selectedService.image ? (
+                  <img
+                    src={selectedService.image}
+                    alt={selectedService.name[language]}
+                    className="w-full h-full object-cover"
+                  />
+                ) : (
+                  <div className="w-full h-full flex flex-col items-center justify-center bg-ivory text-maroon/75">
+                    <span className="font-serif text-5xl text-gold mb-1" aria-hidden="true">ॐ</span>
+                    <span className="text-[11px] uppercase tracking-[0.16em] text-ink-muted">
+                      {t.brand.name}
+                    </span>
+                  </div>
+                )}
               </div>
               <div className="p-6 space-y-4">
                 <div className="text-xs uppercase tracking-[0.16em] text-saffron font-semibold">

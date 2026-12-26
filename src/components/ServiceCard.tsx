@@ -14,12 +14,21 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service }) => {
   return (
     <article className="sacred-card bg-surface rounded-2xl border border-ivory-border overflow-hidden flex flex-col h-full shadow-card">
       <div className="relative aspect-[4/3] overflow-hidden bg-ivory-deep">
-        <img
-          src={service.image}
-          alt={service.name[language]}
-          className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
-          loading="lazy"
-        />
+        {service.image ? (
+          <img
+            src={service.image}
+            alt={service.name[language]}
+            className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+            loading="lazy"
+          />
+        ) : (
+          <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-b from-ivory to-ivory-deep border-b border-ivory-border text-maroon/70">
+            <span className="font-serif text-5xl text-gold mb-2" aria-hidden="true">ॐ</span>
+            <span className="text-[11px] uppercase tracking-[0.18em] text-ink-muted">
+              {t.brand.name}
+            </span>
+          </div>
+        )}
         <span className="absolute top-3 left-3 bg-surface/95 text-maroon text-xs font-medium px-3 py-1 rounded-full border border-gold/40">
           {t.servicesSection.categories[service.category]}
         </span>
