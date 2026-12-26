@@ -7,9 +7,9 @@ export interface SocialAccount {
 }
 
 export const SITE_CONFIG = {
-  phoneDisplay: '+44 7700 900123',
-  phoneHref: 'tel:+447700900123',
-  whatsappNumber: '447700900123',
+  phoneDisplay: '+44 7466 606713',
+  phoneHref: 'tel:+447466606713',
+  whatsappNumber: '447466606713',
   email: 'mayurbhatt51@gmail.com',
   googleProfileUrl: 'https://share.google/SUgFaKJmrxn7CsrHu',
   socials: [
@@ -44,9 +44,9 @@ export const SITE_CONFIG = {
     {
       id: 'whatsapp',
       platform: 'WhatsApp',
-      handle: '+44 7700 900123',
-      displayValue: '+44 7700 900123',
-      url: 'https://wa.me/447700900123',
+      handle: '+44 7466 606713',
+      displayValue: '+44 7466 606713',
+      url: 'https://wa.me/447466606713',
     },
   ] as SocialAccount[],
 };

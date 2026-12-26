@@ -68,14 +68,14 @@ export const ContactPage: React.FC = () => {
               {
                 icon: Phone,
                 label: t.contact.phoneLabel,
-                value: '+44 7700 900123',
-                href: 'tel:+447700900123',
+                value: '+44 7466 606713',
+                href: 'tel:+447466606713',
               },
               {
                 icon: MessageCircle,
                 label: t.contact.whatsappLabel,
-                value: '+44 7700 900123',
-                href: 'https://wa.me/447700900123',
+                value: '+44 7466 606713',
+                href: 'https://wa.me/447466606713',
               },
               {
                 icon: Mail,
@@ -123,7 +123,7 @@ export const ContactPage: React.FC = () => {
 
             <div className="pt-4 border-t border-ivory-border">
               <a
-                href="https://wa.me/447700900123"
+                href="https://wa.me/447466606713"
                 target="_blank"
                 rel="noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-sage hover:opacity-95 text-white font-medium py-3 transition-opacity"

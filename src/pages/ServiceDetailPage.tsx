@@ -94,7 +94,7 @@ export const ServiceDetailPage: React.FC = () => {
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <a
-                  href={`https://wa.me/447700900123?text=${waText}`}
+                  href={`https://wa.me/447466606713?text=${waText}`}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-sage hover:opacity-95 text-white font-medium px-6 py-3.5 transition-opacity"

@@ -83,7 +83,7 @@ All main details live in **simple, easy-to-find files**:
 - **YouTube:** `@mayurbhatt309`
 - **Facebook:** `Pandit Mayur Bhatt`
 - **Google Reviews:** `https://share.google/SUgFaKJmrxn7CsrHu`
-- **Phone / WhatsApp:** Currently a placeholder (`+44 7700 900123`) — update `phoneDisplay`, `phoneHref`, `whatsappNumber`, and the WhatsApp `url` inside `src/data/siteConfig.ts` when ready.
+- **Phone / WhatsApp:** `+44 7466 606713`
 
 ---
 

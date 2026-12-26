@@ -150,8 +150,8 @@ export const Footer: React.FC = () => {
             <ul className="space-y-3 text-sm text-ink-light">
               <li className="flex items-start gap-2.5">
                 <Phone className="w-4 h-4 text-saffron shrink-0 mt-0.5" />
-                <a href="tel:+447700900123" className="hover:text-maroon">
-                  +44 7700 900123
+                <a href="tel:+447466606713" className="hover:text-maroon">
+                  +44 7466 606713
                 </a>
               </li>
               <li className="flex items-start gap-2.5">

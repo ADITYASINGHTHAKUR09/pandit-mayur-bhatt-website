@@ -8,7 +8,7 @@ export const WhatsAppFloat: React.FC = () => {
 
   return (
     <a
-      href={`https://wa.me/447700900123?text=${message}`}
+      href={`https://wa.me/447466606713?text=${message}`}
       target="_blank"
       rel="noreferrer"
       aria-label={t.common.whatsappFloat}
